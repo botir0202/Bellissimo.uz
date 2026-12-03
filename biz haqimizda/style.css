@@ -24,15 +24,17 @@
 #allWrapperSecondDiv {
     max-width: 1200px;
     width: 100%;
+    border: solid;
     margin: 0 auto;
     padding: 5px;
 }
 
 #navbarOne {
     display: flex;
-    width: 100%;
+    width: 1150px;
     height: 40px;
-    border-bottom: solid 1px rgb(237, 231, 231);
+    border-bottom: solid 1px grey;
+    margin: 0 auto;
 
     ul {
         list-style: none;
@@ -75,13 +77,14 @@
 
 #navBarTwo {
     padding: 20px 0 0 0;
-    width: 100%;
+    width: 1150px;
+    margin: 0px 0px 0px 185px;
 }
 
 #ulNavbarTWo {
     list-style: none;
     display: grid;
-    grid-template-columns: auto auto auto;
+    grid-template-columns: auto auto auto auto;
     width: 10%;
     gap: 80px;
 }
@@ -94,25 +97,24 @@
     height: 44px;
     padding: 7px;
     border-radius: 10px;
-    margin-right: 50px;
 }
 
 #wrapperLocation {
     position: relative;
+    left: -50px;
 }
 
 #city {
     position: absolute;
     top: 0;
     right: -50px;
-    text-align: center;
 }
 
 #HowManyMinutes {
     position: absolute;
     top: 20px;
     font-size: 15px;
-    right: -47px;
+    right: -72px;
     color: #64748b;
 }
 
@@ -137,4 +139,8 @@
     top: 8px;
     color: #3f3f3f;
     right: -160px;
+}
+
+#wrapperHalalLogo {
+    margin-left: 370px;
 }
