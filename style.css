@@ -119,10 +119,10 @@
   padding: 7px;
   border-radius: 10px;
 }
-.delivery:hover >.hoverDeliveryDiv {
+.delivery:hover > .hoverDeliveryDiv {
   opacity: 1;
 }
-.hoverDeliveryDiv{
+.hoverDeliveryDiv {
   width: 150px;
   color: black;
   height: 90px;
@@ -130,11 +130,11 @@
   background-color: white;
   padding: 5px;
   position: absolute;
-border-radius: 5px;
-box-shadow: #828282 1px 1px 4px;
-opacity: 0;
-top: 50px;
-transition: 300ms;
+  border-radius: 5px;
+  box-shadow: #828282 1px 1px 4px;
+  opacity: 0;
+  top: 50px;
+  transition: 300ms;
 }
 #ulSecond {
   display: flex;
@@ -172,14 +172,24 @@ transition: 300ms;
   max-width: 80px;
   width: 100%;
 }
-#direct{
-display: block;
-margin-top: 3px;
-background-color: red;
-color: white;
-padding: 2px 4px;
-width: 100%;
-border-radius: 5px;
-border: none;
-
+#direct {
+  display: block;
+  margin-top: 3px;
+  background-color: red;
+  color: white;
+  padding: 2px 4px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+}
+#main_part {
+  width: 100%;
+  height: 412.2px;
+  border: solid red;
+  border-radius: 10px;
+  background-color: #006f4c;
+  margin: 12px auto;
+}
+#yetkazib-berish-yoki-olib-ketish-filialni-tanlash{
+  width: 100%;
 }
