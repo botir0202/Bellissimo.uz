@@ -20,6 +20,7 @@
   width: 100%;
   margin: 0 auto;
 }
+
 #allWrapperSecondDiv {
   max-width: 1200px;
   width: 100%;
@@ -27,11 +28,13 @@
   margin: 0 auto;
   padding: 5px;
 }
+
 #navbarOne {
   display: flex;
   width: 100%;
   height: 40px;
   border-bottom: solid 1px grey;
+
   ul {
     list-style: none;
     align-items: center;
@@ -39,20 +42,24 @@
     width: 100%;
     display: flex;
     gap: 30px;
+
     a {
       color: #828282;
       text-decoration: none;
     }
   }
 }
+
 #selectLanguage {
   position: absolute;
   right: 10px;
   background-color: white;
   border: none;
+
   select {
     font-size: 16px;
     border: none;
+
     option {
       background-color: white;
       border-radius: 20px;
@@ -60,11 +67,13 @@
     }
   }
 }
+
 #telNumer {
   color: #006f4c;
   font-weight: bold;
   font-size: 16px;
 }
+
 #navBarTwo {
   padding: 20px 0 0 0;
   width: 100%;
@@ -77,12 +86,20 @@
 }
 #ulNavbarTWo {
   list-style: none;
+<<<<<<< HEAD
+  display: grid;
+  grid-template-columns: auto auto auto;
+  width: 10%;
+  gap: 80px;
+=======
   display: flex;
   justify-content: space-between;
   max-width: 400px;
   width: 100%;
   align-items: center;
+>>>>>>> 31f76c016067fc037297d11a0665000edc2d3908
 }
+
 #locationDot {
   color: #006f4c;
   font-size: 23px;
@@ -92,14 +109,17 @@
   padding: 7px;
   border-radius: 10px;
 }
+
 #wrapperLocation {
   position: relative;
 }
+
 #city {
   position: absolute;
   top: 0;
   right: -50px;
 }
+
 #HowManyMinutes {
   position: absolute;
   top: 22px;
@@ -107,10 +127,16 @@
   right: -53px;
   color: #64748b;
 }
+
 #WrapperDelivery {
   position: relative;
 }
+<<<<<<< HEAD
+
+#delivery {
+=======
 .delivery {
+>>>>>>> 31f76c016067fc037297d11a0665000edc2d3908
   color: #006f4c;
   font-size: 23px;
   background-color: #f4f4f4;
@@ -119,6 +145,16 @@
   padding: 7px;
   border-radius: 10px;
 }
+<<<<<<< HEAD
+
+#about {
+  font-size: 11px;
+  position: absolute;
+  width: 150px;
+  top: 8px;
+  color: #3f3f3f;
+  right: -160px;
+=======
 .delivery:hover > .hoverDeliveryDiv {
   opacity: 1;
 }
@@ -192,4 +228,5 @@
 }
 #yetkazib-berish-yoki-olib-ketish-filialni-tanlash{
   width: 100%;
+>>>>>>> 31f76c016067fc037297d11a0665000edc2d3908
 }
